@@ -27,7 +27,7 @@ document.querySelector('#enquiry-form').addEventListener('submit', (event) => {
     `You can reach me at ${data.get('contact')}.`,
     data.get('project') ? `Here is a little about my project: ${data.get('project')}` : ''
   ].filter(Boolean).join('\n\n');
-  const whatsappUrl = `https://wa.me/919075457523?text=${encodeURIComponent(enquiry)}`;
+  const whatsappUrl = `https://wa.me/919705457523?text=${encodeURIComponent(enquiry)}`;
   window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
   document.querySelector('#form-note').textContent = 'WhatsApp opened with your enquiry. Review it and tap Send.';
 });
