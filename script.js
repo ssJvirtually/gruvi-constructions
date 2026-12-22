@@ -23,18 +23,18 @@ document.querySelector('#enquiry-form').addEventListener('submit', (event) => {
   const form = event.currentTarget;
   const data = new FormData(form);
   const enquiry = [
-    `Hello Groovy Designs, my name is ${data.get('name')}.`,
+    `Hello Gruvi Constructions, my name is ${data.get('name')}.`,
     `You can reach me at ${data.get('contact')}.`,
     data.get('project') ? `Here is a little about my project: ${data.get('project')}` : ''
   ].filter(Boolean).join('\n\n');
   if (navigator.clipboard) {
     navigator.clipboard.writeText(enquiry).then(() => {
-      document.querySelector('#form-note').textContent = 'Copied. Paste your enquiry into a message to Groovy Designs.';
+      document.querySelector('#form-note').textContent = 'Copied. Paste your enquiry into a message to Gruvi Constructions.';
     }).catch(() => {
-      document.querySelector('#form-note').textContent = 'Your enquiry is ready. Share it with Groovy Designs to get started.';
+      document.querySelector('#form-note').textContent = 'Your enquiry is ready. Share it with Gruvi Constructions to get started.';
     });
   } else {
-    document.querySelector('#form-note').textContent = 'Your enquiry is ready. Share it with Groovy Designs to get started.';
+    document.querySelector('#form-note').textContent = 'Your enquiry is ready. Share it with Gruvi Constructions to get started.';
   }
   form.reset();
 });

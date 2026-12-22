@@ -1,6 +1,6 @@
-# Groovy Designs
+# Gruvi Constructions
 
-A responsive, static website for Groovy Designs, an Indian home construction and interior design studio.
+A responsive, static website for Gruvi Constructions, an Indian construction and interior design studio.
 
 ## Preview locally
 
